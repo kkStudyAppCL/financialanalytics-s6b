@@ -5,13 +5,13 @@
 // 1. Paste your Firebase web-app config below.  2. Put the teacher's e-mail (lower case) in ADMIN_EMAILS
 //    and in firestore.rules (they must match).
 const firebaseConfig = {
-  apiKey: "AIzaSyC31H1ZZ4xo7vP32ACxpfD-wFfUSle0lp0",
-  authDomain: "financialanalytics-s6.firebaseapp.com",
-  projectId: "financialanalytics-s6",
-  storageBucket: "financialanalytics-s6.firebasestorage.app",
-  messagingSenderId: "532053234705",
-  appId: "1:532053234705:web:765e6d0755561f3b208db0",
-  measurementId: "G-EPCJ3J8SPX"
+  apiKey: "AIzaSyAQ4K0jiIyyx-eNy6IAXJDR1NDNBB9-4_M",
+  authDomain: "financialanalytics-s6b.firebaseapp.com",
+  projectId: "financialanalytics-s6b",
+  storageBucket: "financialanalytics-s6b.firebasestorage.app",
+  messagingSenderId: "772856117162",
+  appId: "1:772856117162:web:b318abce07a5a0b447ddd3",
+  measurementId: "G-5SFNM2H54Q"
 };
 const ADMIN_EMAILS = ["adminkkcampus@gmail.com"];
 // Firebase App Check (README, Part E): makes the database answer only this website.
